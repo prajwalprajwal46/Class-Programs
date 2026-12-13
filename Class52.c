@@ -5,8 +5,9 @@ char name[50];
 int id;
 float marks;
 };
-void main()
+int main()
 {
+  
 struct participant p[50];
 int n,i;
 float sum=0,avg;
@@ -14,6 +15,7 @@ printf("enter number of participant");
 scanf("%d",&n);
 for(i=0;i<n;i++)
 {
+  
 printf("enter details of participant %d\n",i+1);
 printf("enter name");
 scanf("%s",p[i].name);
@@ -33,5 +35,6 @@ if(p[i].marks>avg)
 {
 printf("%s\t\t%d\t\t%0.2f\n",p[i].name,p[i].id,p[i].marks);
 }
+  return 0;
 }
 }
