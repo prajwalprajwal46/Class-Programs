@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
 float a,b;
 char op;
@@ -13,4 +13,5 @@ case '*': printf("result = %0.2f",a*b); break;
 case '/': printf("result = %0.2f",a/b); break;
 default: printf("invalid operator");
 }
+  return 0;
 }
