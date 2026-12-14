@@ -1,5 +1,5 @@
 #include<stdio.h>
-int main()
+void main()
 {
 int a[20],sum=0,esum=0,osum,n,i;
 printf("enter the array size");
@@ -20,6 +20,5 @@ osum=osum+a[i];
 printf("size of all no. is %d\n",sum);
 printf("sum of even numbers is %d\n",esum);
 printf("sum of odd numbers is %d\n",osum);
-return 0;
 }
 }
