@@ -1,5 +1,9 @@
 #include<stdio.h>
-void main()
+int main()
 {
 printf("****");
+
+return 0;
 }
+
+
