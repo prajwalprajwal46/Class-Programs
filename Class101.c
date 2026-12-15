@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
   int age;
 printf("enter the age");
@@ -12,4 +12,6 @@ else
 {
 printf("not eligible to vote");
 }
+return 0;
 }
+
