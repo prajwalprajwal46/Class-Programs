@@ -12,4 +12,5 @@ base=base*2;
 bin=bin/10;
 }
 printf("decimal = %d",dec);
+printf("thankyou!");
 }
