@@ -1,6 +1,7 @@
-
 #include<stdio.h>
-void main()
+int main()
 {
 printf("**\n*");
+return 0;
 }
+
