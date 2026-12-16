@@ -27,3 +27,5 @@ int main() {
     printf("\nFile copied successfully\n");
     fclose(fp1);
     fclose(fp2);
+    return 0;
+}
