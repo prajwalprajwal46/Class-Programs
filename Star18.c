@@ -11,3 +11,7 @@ int main() {
         printf("Invalid number of students.\n");
         return 0;
     }
+    printf("Enter the student names:\n");
+    for (i = 0; i < n; i++) {
+        scanf("%49s", name[i]);
+    }
