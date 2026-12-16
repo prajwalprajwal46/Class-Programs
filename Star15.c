@@ -13,4 +13,8 @@ printf("Enter the number of trading days:\n");
         return 0;
     }
 
+printf("Enter the closing prices for %d days:\n", n);
+    for (i = 0; i < n; i++) {
+        scanf("%f", &a[i]);
+    }
 
