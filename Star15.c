@@ -22,4 +22,12 @@ ptr = a;
         sum = sum + *ptr;
         ptr++;
     }
+mean = sum / n;
+
+    ptr = a;
+    for (i = 0; i < n; i++) {
+        sumvar = sumvar + pow((*ptr - mean), 2);
+        ptr++;
+    }
+
 
