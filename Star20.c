@@ -5,4 +5,8 @@ struct participant {
     int id;
     float marks;
 };
+int main() {
+    struct participant p[50];
+    int n, i;
+    float sum = 0.0f, avg;
 
