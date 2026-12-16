@@ -21,3 +21,9 @@ int main() {
         printf("\nEnter details of Participant %d:\n", i + 1);
         printf("Enter Name: ");
         scanf("%49s", p[i].name);
+        printf("Enter Enrollment ID: ");
+        scanf("%d", &p[i].id);
+        printf("Enter Exam Score: ");
+        scanf("%f", &p[i].marks);
+        sum = sum + p[i].marks;
+    }
