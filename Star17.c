@@ -15,3 +15,8 @@ int main() {
     scanf("%d %d", &p, &q);
 
     if (n != p) {
+        printf("Matrix multiplication not possible\n");
+        return 0;
+    }
+
+    printf("Enter the elements of matrix A:\n");
