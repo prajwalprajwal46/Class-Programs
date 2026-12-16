@@ -7,3 +7,7 @@ int main() {
 
     printf("Enter the number of students: ");
     scanf("%d", &n);
+    if (n <= 0 || n > 50) {
+        printf("Invalid number of students.\n");
+        return 0;
+    }
