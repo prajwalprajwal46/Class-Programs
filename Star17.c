@@ -7,3 +7,7 @@ void compute_matrix(int a[50][50], int b[50][50], int c[50][50], int m, int n, i
 
 int main() {
     int a[50][50], b[50][50], c[50][50];
+    int m, n, p, q;
+
+    printf("Enter the order of Matrix A:\n");
+    scanf("%d %d", &m, &n);
