@@ -14,3 +14,7 @@ return 1;
 void main()
 {
   
+int key,res;
+printf("enter the numeric key");
+scanf("%d",&key);
+res=prime(key);
