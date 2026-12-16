@@ -24,3 +24,6 @@ int main() {
     while ((ch = fgetc(fp1)) != EOF) {
         fputc(ch, fp2);
     }
+    printf("\nFile copied successfully\n");
+    fclose(fp1);
+    fclose(fp2);
