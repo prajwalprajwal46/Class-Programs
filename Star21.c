@@ -21,3 +21,6 @@ int main() {
         fclose(fp1);
         return 1;
     }
+    while ((ch = fgetc(fp1)) != EOF) {
+        fputc(ch, fp2);
+    }
