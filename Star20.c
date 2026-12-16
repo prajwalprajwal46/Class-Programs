@@ -27,3 +27,7 @@ int main() {
         scanf("%f", &p[i].marks);
         sum = sum + p[i].marks;
     }
+    avg = sum / n;
+
+    printf("\nBatch Average Score = %.2f\n", avg);
+    printf("\nParticipants Eligible for Distinction:\n");
