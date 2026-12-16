@@ -59,4 +59,15 @@ void print_matrix(int mat[50][50], int rows, int cols) {
         printf("\n");
     }
 }
+void compute_matrix(int a[50][50], int b[50][50], int c[50][50], int m, int n, int q) {
+    int i, j, k;
+    for (i = 0; i < m; i++) {
+        for (j = 0; j < q; j++) {
+            c[i][j] = 0;
+            for (k = 0; k < n; k++) {
+                c[i][j] = c[i][j] + a[i][k] * b[k][j];
+            }
+        }
+    }
+}
 
