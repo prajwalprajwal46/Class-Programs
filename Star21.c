@@ -15,3 +15,9 @@ int main() {
         printf("Source file cannot be opened\n");
         return 1;
     }
+    fp2 = fopen(target, "w");
+    if (fp2 == NULL) {
+        printf("Target file cannot be created\n");
+        fclose(fp1);
+        return 1;
+    }
