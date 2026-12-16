@@ -31,3 +31,7 @@ int main() {
 
     printf("\nBatch Average Score = %.2f\n", avg);
     printf("\nParticipants Eligible for Distinction:\n");
+    printf("Name\t\tEnrollment ID\tScore\n");
+
+    for (i = 0; i < n; i++) {
+        if (p[i].marks > avg) {
