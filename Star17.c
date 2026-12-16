@@ -11,3 +11,7 @@ int main() {
 
     printf("Enter the order of Matrix A:\n");
     scanf("%d %d", &m, &n);
+    printf("Enter the order of Matrix B:\n");
+    scanf("%d %d", &p, &q);
+
+    if (n != p) {
