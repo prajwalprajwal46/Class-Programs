@@ -10,3 +10,10 @@ int main() {
     int n, i;
     float sum = 0.0f, avg;
 
+    printf("Enter number of participants: ");
+    scanf("%d", &n);
+
+    if (n <= 0 || n > 50) {
+        printf("Invalid number of participants.\n");
+        return 0;
+    }
