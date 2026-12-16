@@ -17,4 +17,9 @@ printf("Enter the closing prices for %d days:\n", n);
     for (i = 0; i < n; i++) {
         scanf("%f", &a[i]);
     }
+ptr = a;
+    for (i = 0; i < n; i++) {
+        sum = sum + *ptr;
+        ptr++;
+    }
 
