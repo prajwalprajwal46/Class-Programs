@@ -35,3 +35,6 @@ int main() {
 
     for (i = 0; i < n; i++) {
         if (p[i].marks > avg) {
+            printf("%s\t\t%d\t\t%.2f\n", p[i].name, p[i].id, p[i].marks);
+        }
+    }
