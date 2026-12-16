@@ -35,3 +35,10 @@ int main() {
     print_matrix(b, p, q);
 
     printf("\nMatrix Multiplication:\n");
+    compute_matrix(a, b, c, m, n, q);
+
+    printf("Resultant matrix:\n");
+    print_matrix(c, m, q);
+
+    return 0;
+}
