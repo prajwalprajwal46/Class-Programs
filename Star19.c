@@ -30,4 +30,6 @@ int main() {
     swap_ref(&x, &y);
     printf("Bed numbers after swapping using Call by Reference:\n");
     printf("Bed 1 = %d\tBed 2 = %d\n", x, y);
+    return 0;
+}
 
