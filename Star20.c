@@ -17,3 +17,7 @@ int main() {
         printf("Invalid number of participants.\n");
         return 0;
     }
+    for (i = 0; i < n; i++) {
+        printf("\nEnter details of Participant %d:\n", i + 1);
+        printf("Enter Name: ");
+        scanf("%49s", p[i].name);
