@@ -30,3 +30,8 @@ int main() {
     print_matrix(a, m, n);
 
     printf("Enter the elements of matrix B:\n");
+    read_matrix(b, p, q);
+    printf("Matrix B is displayed as:\n");
+    print_matrix(b, p, q);
+
+    printf("\nMatrix Multiplication:\n");
