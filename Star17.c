@@ -25,3 +25,8 @@ int main() {
     print_matrix(a, m, n);
 
     printf("Enter the elements of matrix B:\n");
+    read_matrix(a, m, n);
+    printf("Matrix A is displayed as:\n");
+    print_matrix(a, m, n);
+
+    printf("Enter the elements of matrix B:\n");
