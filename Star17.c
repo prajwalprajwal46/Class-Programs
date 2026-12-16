@@ -3,3 +3,7 @@
 
 void read_matrix(int mat[50][50], int rows, int cols);
 void print_matrix(int mat[50][50], int rows, int cols);
+void compute_matrix(int a[50][50], int b[50][50], int c[50][50], int m, int n, int q);
+
+int main() {
+    int a[50][50], b[50][50], c[50][50];
