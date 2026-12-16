@@ -20,4 +20,8 @@ int main() {
 
     printf("Enter the bed numbers of two patients:\n");
     scanf("%d %d", &x, &y);
+    printf("Original Patient Bed Assignments:\n");
+    printf("Bed 1 = %d\tBed 2 = %d\n", x, y);
+
+    printf("\nDemonstrating Call by Value:\n");
 
