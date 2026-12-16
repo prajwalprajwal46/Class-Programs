@@ -38,3 +38,5 @@ int main() {
             printf("%s\t\t%d\t\t%.2f\n", p[i].name, p[i].id, p[i].marks);
         }
     }
+    return 0;
+}
