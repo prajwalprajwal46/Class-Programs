@@ -24,3 +24,11 @@ int main() {
             }
         }
     }
+    printf("\nStudent Names in Alphabetical Order:\n");
+    for (i = 0; i < n; i++) {
+        printf("%s\n", name[i]);
+    }
+
+    return 0;
+}
+
