@@ -18,3 +18,6 @@ int key,res;
 printf("enter the numeric key");
 scanf("%d",&key);
 res=prime(key);
+if(res==1)
+  printf("%d is a prime number (valid key)",key);
+else
