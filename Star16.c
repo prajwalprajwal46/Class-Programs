@@ -21,3 +21,5 @@ res=prime(key);
 if(res==1)
   printf("%d is a prime number (valid key)",key);
 else
+printf("%d is not a prime number (invalid key)",key);
+}
