@@ -36,5 +36,6 @@ var = sumvar / n;
     printf("Average closing price: %.2f\n", mean);
     printf("Standard Deviation: %.2f\n", sd);
 
-
+return 0;
+}
 
