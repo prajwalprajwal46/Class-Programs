@@ -29,5 +29,12 @@ mean = sum / n;
         sumvar = sumvar + pow((*ptr - mean), 2);
         ptr++;
     }
+var = sumvar / n;
+    sd = sqrt(var);
+
+    printf("Total sum of closing prices: %.2f\n", sum);
+    printf("Average closing price: %.2f\n", mean);
+    printf("Standard Deviation: %.2f\n", sd);
+
 
 
