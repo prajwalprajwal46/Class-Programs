@@ -15,3 +15,9 @@ void swap_ref(int *x, int *y) {
     *x = *y;
     *y = temp;
 }
+int main() {
+    int x, y;
+
+    printf("Enter the bed numbers of two patients:\n");
+    scanf("%d %d", &x, &y);
+
