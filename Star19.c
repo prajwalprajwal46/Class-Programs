@@ -24,4 +24,8 @@ int main() {
     printf("Bed 1 = %d\tBed 2 = %d\n", x, y);
 
     printf("\nDemonstrating Call by Value:\n");
+    swap_val(x, y);
+
+    printf("\nDemonstrating Call by Reference:\n");
+    swap_ref(&x, &y);
 
