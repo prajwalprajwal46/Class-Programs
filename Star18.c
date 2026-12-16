@@ -15,3 +15,7 @@ int main() {
     for (i = 0; i < n; i++) {
         scanf("%49s", name[i]);
     }
+    for (i = 0; i < n - 1; i++) {
+        for (j = 0; j < n - i - 1; j++) {
+            if (strcmp(name[j], name[j + 1]) > 0) {
+                strcpy(temp, name[j]);
