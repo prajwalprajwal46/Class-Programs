@@ -10,3 +10,8 @@ int main() {
 
     printf("Enter the target file name: ");
     scanf("%49s", target);
+    fp1 = fopen(source, "r");
+    if (fp1 == NULL) {
+        printf("Source file cannot be opened\n");
+        return 1;
+    }
