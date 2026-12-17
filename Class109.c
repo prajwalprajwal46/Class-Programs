@@ -22,4 +22,9 @@ case 3:printf("result %d",a*b);
 break;
 case 4:if(b==0)
 printf("cannot divide by zero");
+else
+printf("result %f",(float)a/b);
+break;
+case 5:printf("thank you");
+break;
 
