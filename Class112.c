@@ -36,3 +36,6 @@ printf("id name net salary\n");
 for(i=0;i<n;i++)
 {
 printf("%d %s %f\n",e[i].id,e[i].name,e[i].net);
+}
+return 0;
+}
