@@ -10,3 +10,10 @@ else
 b[k++]=a[j++];
   }
 
+while(i<=m)
+b[k++]=a[i++];
+while(j<=r)
+b[k++]=a[j++];
+for(i=l;i<=r;i++)
+a[i]=b[i];
+}
