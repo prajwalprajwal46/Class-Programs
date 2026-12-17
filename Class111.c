@@ -45,3 +45,10 @@ printf("book issued");
 }
 else if(ch==2 && b[i].status==0)
 {
+b[i].status=1;
+printf("book returned");
+}
+else
+printf("action not possible");
+}
+}
