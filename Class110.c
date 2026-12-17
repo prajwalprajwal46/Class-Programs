@@ -25,4 +25,7 @@ if(f[i]!=0)
 f[i]=c;
 }
 printf("element frequency\n");
-
+for(i=0;i<n;i++)
+{
+if(f[i]!=0)
+  
