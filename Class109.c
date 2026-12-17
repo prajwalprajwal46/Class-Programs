@@ -3,7 +3,7 @@ int main()
 {
 int ch,a,b;
 do
-  {
+{
 printf("\n1.add 2.subtract 3.multiply 4.divide 5.exit\n");
 printf("enter your choice\n");
 scanf("%d",&ch);
@@ -27,11 +27,8 @@ printf("result %f",(float)a/b);
 break;
 case 5:printf("thank you");
 break;
-
 default:printf("invalid choice");
 }
-}while(ch!=5);
-return 0;
 }while(ch!=5);
 return 0;
 }
