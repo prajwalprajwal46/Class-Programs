@@ -20,3 +20,7 @@ printf("enter id, name and basic salary\n");
 scanf("%d%s%f",&e[i].id,e[i].name,&e[i].basic);
 e[i].net=e[i].basic+0.2*e[i].basic+0.1*e[i].basic-0.12*e[i].basic;
 }
+for(i=0;i<n-1;i++)
+{
+for(j=0;j<n-i-1;j++)
+{
