@@ -38,3 +38,7 @@ for(i=0;i<n;i++)
 {
 scanf("%d",&a[i]);
 }
+msort(a,0,n-1);
+printf("sorted array\n");
+for(i=0;i<n;i++)
+  
