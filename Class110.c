@@ -21,4 +21,8 @@ c++;
 f[j]=0;
 }
 }
+if(f[i]!=0)
+f[i]=c;
+}
+printf("element frequency\n");
 
