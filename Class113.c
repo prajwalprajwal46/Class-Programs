@@ -29,3 +29,9 @@ void transpose(int a[10][10],int t[10][10],int r,int c)
 int i,j;
 for(i=0;i<r;i++)
 {
+for(j=0;j<c;j++)
+{
+t[j][i]=a[i][j];
+}
+}
+}
