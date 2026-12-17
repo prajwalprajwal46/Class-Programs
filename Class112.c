@@ -24,3 +24,7 @@ for(i=0;i<n-1;i++)
 {
 for(j=0;j<n-i-1;j++)
 {
+if(e[j].net<e[j+1].net)
+{
+t=e[j];
+e[j]=e[j+1];
