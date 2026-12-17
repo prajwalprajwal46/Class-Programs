@@ -52,3 +52,7 @@ else
 printf("action not possible");
 }
 }
+if(f==0)
+printf("book not found");
+}
+return 0;
