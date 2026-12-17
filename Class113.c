@@ -35,3 +35,8 @@ t[j][i]=a[i][j];
 }
 }
 }
+int main()
+{
+int a[10][10],t[10][10],r,c;
+printf("enter rows and columns\n");
+scanf("%d%d",&r,&c);
