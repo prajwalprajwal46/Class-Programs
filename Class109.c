@@ -30,3 +30,5 @@ break;
 
 default:printf("invalid choice");
 }
+}while(ch!=5);
+return 0;
