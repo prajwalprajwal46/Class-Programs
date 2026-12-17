@@ -44,3 +44,8 @@ printf("enter the matrix\n");
 input(a,r,c);
 printf("original matrix\n");
 show(a,r,c);
+transpose(a,t,r,c);
+printf("transpose\n");
+show(t,c,r);
+return 0;
+}
