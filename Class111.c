@@ -40,3 +40,8 @@ if(b[i].id==id)
 f=1;
 if(ch==1 && b[i].status==1)
 {
+b[i].status=0;
+printf("book issued");
+}
+else if(ch==2 && b[i].status==0)
+{
