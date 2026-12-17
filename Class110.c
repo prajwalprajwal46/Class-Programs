@@ -31,3 +31,5 @@ if(f[i]!=0)
   printf("%d %d\n",a[i],f[i]);
 }
 
+return 0;
+}
