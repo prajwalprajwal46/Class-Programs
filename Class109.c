@@ -12,4 +12,10 @@ if(ch>=1 && ch<=4)
 printf("enter two numbers\n");
 scanf("%d%d",&a,&b);
 }
+switch(ch)
+{
+case 1:printf("result %d",a+b);
+break;
+case 2:printf("result %d",a-b);
+break;
 
