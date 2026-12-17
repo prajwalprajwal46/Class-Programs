@@ -28,3 +28,5 @@ break;
 case 5:printf("thank you");
 break;
 
+default:printf("invalid choice");
+}
