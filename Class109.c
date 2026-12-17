@@ -18,4 +18,8 @@ case 1:printf("result %d",a+b);
 break;
 case 2:printf("result %d",a-b);
 break;
+case 3:printf("result %d",a*b);
+break;
+case 4:if(b==0)
+printf("cannot divide by zero");
 
