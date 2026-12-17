@@ -24,3 +24,9 @@ if(ch==4)
 break;
 if(ch==3)
 {
+for(i=0;i<5;i++)
+{
+printf("%d %s %s\n",b[i].id,b[i].name,b[i].status?"available":"issued");
+}
+continue;
+}
