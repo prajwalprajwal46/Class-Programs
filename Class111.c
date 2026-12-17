@@ -18,3 +18,9 @@ b[i].status=1;
 }
 while(1)
 {
+printf("\n1.issue 2.return 3.display 4.exit\n");
+scanf("%d",&ch);
+if(ch==4)
+break;
+if(ch==3)
+{
