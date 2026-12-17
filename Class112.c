@@ -28,3 +28,8 @@ if(e[j].net<e[j+1].net)
 {
 t=e[j];
 e[j]=e[j+1];
+e[j+1]=t;
+}
+}
+}
+printf("id name net salary\n");
