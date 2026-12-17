@@ -17,3 +17,10 @@ b[k++]=a[j++];
 for(i=l;i<=r;i++)
 a[i]=b[i];
 }
+void msort(int a[],int l,int r)
+{
+int m;
+if(l<r)
+{
+m=(l+r)/2;
+msort(a,l,m);
