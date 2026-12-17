@@ -15,3 +15,8 @@ printf("enter the number of employees\n");
 scanf("%d",&n);
 for(i=0;i<n;i++)
   
+{
+printf("enter id, name and basic salary\n");
+scanf("%d%s%f",&e[i].id,e[i].name,&e[i].basic);
+e[i].net=e[i].basic+0.2*e[i].basic+0.1*e[i].basic-0.12*e[i].basic;
+}
