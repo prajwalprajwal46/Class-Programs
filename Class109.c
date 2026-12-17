@@ -7,4 +7,9 @@ do
 printf("\n1.add 2.subtract 3.multiply 4.divide 5.exit\n");
 printf("enter your choice\n");
 scanf("%d",&ch);
+if(ch>=1 && ch<=4)
+{
+printf("enter two numbers\n");
+scanf("%d%d",&a,&b);
+}
 
