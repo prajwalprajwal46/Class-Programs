@@ -28,3 +28,8 @@ msort(a,m+1,r);
 merge(a,l,m,r);
 }
 }
+int main()
+{
+int a[50],n,i;
+printf("enter the number of elements\n");
+scanf("%d",&n);
