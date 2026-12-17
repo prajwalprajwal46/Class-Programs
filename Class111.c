@@ -35,3 +35,8 @@ scanf("%d",&id);
 f=0;
 for(i=0;i<5;i++)
 {
+if(b[i].id==id)
+{
+f=1;
+if(ch==1 && b[i].status==1)
+{
