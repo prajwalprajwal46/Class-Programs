@@ -10,4 +10,8 @@ for(i=0;i<n;i++)
 scanf("%d",&a[i]);
 f[i]=-1;
 }
+for(i=0;i<n;i++)
+{
+c=1;
+for(j=i+1;j<n;j++)
 
