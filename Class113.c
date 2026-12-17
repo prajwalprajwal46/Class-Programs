@@ -40,3 +40,7 @@ int main()
 int a[10][10],t[10][10],r,c;
 printf("enter rows and columns\n");
 scanf("%d%d",&r,&c);
+printf("enter the matrix\n");
+input(a,r,c);
+printf("original matrix\n");
+show(a,r,c);
