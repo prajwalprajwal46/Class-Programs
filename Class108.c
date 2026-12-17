@@ -24,3 +24,7 @@ if(l<r)
 {
 m=(l+r)/2;
 msort(a,l,m);
+msort(a,m+1,r);
+merge(a,l,m,r);
+}
+}
