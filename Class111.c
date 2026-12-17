@@ -30,3 +30,8 @@ printf("%d %s %s\n",b[i].id,b[i].name,b[i].status?"available":"issued");
 }
 continue;
 }
+printf("enter book id\n");
+scanf("%d",&id);
+f=0;
+for(i=0;i<5;i++)
+{
