@@ -75,3 +75,19 @@ return;
 fprintf(fp,"%s member %d book %d\n",msg,mid,bid);
 fclose(fp);
 }
+void showLog()
+{
+FILE *fp;
+char line[100];
+fp=fopen("log.txt","r");
+if(fp==NULL)
+{
+printf("no transactions yet\n");
+return;
+}
+while(fgets(line,100,fp)!=NULL)
+{
+printf("%s",line);
+}
+fclose(fp);
+}
