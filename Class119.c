@@ -118,4 +118,11 @@ if(nb==MAXB)
 printf("library is full\n");
 return;
 }
+printf("enter book id\n");
+scanf("%d",&id);
+if(findBook(id)!=-1)
+{
+printf("book id already exists\n");
+return;
+}
 
