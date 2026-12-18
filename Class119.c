@@ -66,3 +66,12 @@ fwrite(&nm,sizeof(int),1,fp);
 fwrite(m,sizeof(struct member),nm,fp);
 fclose(fp);
 }
+void writeLog(char *msg,int mid,int bid)
+{
+FILE *fp;
+fp=fopen("log.txt","a");
+if(fp==NULL)
+return;
+fprintf(fp,"%s member %d book %d\n",msg,mid,bid);
+fclose(fp);
+}
