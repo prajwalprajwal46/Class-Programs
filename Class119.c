@@ -91,3 +91,13 @@ printf("%s",line);
 }
 fclose(fp);
 }
+int findBook(int id)
+{
+int i;
+for(i=0;i<nb;i++)
+{
+if(b[i].id==id)
+return i;
+}
+return -1;
+}
