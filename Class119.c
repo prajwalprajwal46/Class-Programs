@@ -19,3 +19,6 @@ int mid;
 char name[20];
 int borrowed;
 };
+struct book b[MAXB];
+struct member m[MAXM];
+int nb=0,nm=0;
