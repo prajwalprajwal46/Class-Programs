@@ -371,3 +371,57 @@ saveData();
 writeLog("returned",mid,bid);
 printf("book returned\n");
 }
+void report()
+{
+int i,copies=0,iss=0,mx=0;
+float value=0;
+if(nb==0)
+{
+printf("no books to report\n");
+return;
+}
+for(i=0;i<nb;i++)
+{
+copies=copies+b[i].qty;
+iss=iss+b[i].issued;
+value=value+b[i].qty*b[i].price;
+if(b[i].price>b[mx].price)
+mx=i;
+}
+printf("total titles %d\n",nb);
+printf("total copies %d\n",copies);
+printf("issued copies %d\n",iss);
+printf("available copies %d\n",copies-iss);
+printf("total members %d\n",nm);
+printf("total value %.2f\n",value);
+printf("costliest book %s at %.2f\n",b[mx].title,b[mx].price);
+}
+void bookMenu()
+{
+int ch;
+do
+{
+printf("\n1.add 2.display 3.search 4.update 5.delete\n");
+printf("6.sort by title 7.sort by price 8.back\n");
+scanf("%d",&ch);
+switch(ch)
+{
+case 1:addBook();
+break;
+case 2:displayBooks();
+break;
+case 3:searchBook();
+break;
+case 4:updateBook();
+break;
+case 5:deleteBook();
+break;
+case 6:sortBooks(1);
+break;
+case 7:sortBooks(2);
+break;
+case 8:break;
+default:printf("invalid choice\n");
+}
+}while(ch!=8);
+}
