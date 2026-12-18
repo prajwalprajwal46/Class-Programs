@@ -131,3 +131,10 @@ scanf("%s",b[nb].title);
 printf("enter author\n");
 scanf("%s",b[nb].author);
 
+printf("enter quantity and price\n");
+scanf("%d%f",&b[nb].qty,&b[nb].price);
+b[nb].issued=0;
+nb++;
+saveData();
+printf("book added\n");
+}
