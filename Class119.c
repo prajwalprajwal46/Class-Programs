@@ -100,4 +100,14 @@ if(b[i].id==id)
 return i;
 }
 return -1;
+}int findMember(int id)
+{
+int i;
+for(i=0;i<nm;i++)
+{
+if(m[i].mid==id)
+return i;
 }
+return -1;
+}
+
