@@ -44,3 +44,15 @@ nb=0;
 if(nm<0||nm>MAXM)
 nm=0;
 }
+void saveData()
+{
+FILE *fp;
+fp=fopen("books.dat","wb");
+if(fp==NULL)
+{
+printf("unable to save books\n");
+return;
+}
+fwrite(&nb,sizeof(int),1,fp);
+fwrite(b,sizeof(struct book),nb,fp);
+fclose(fp);
