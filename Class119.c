@@ -9,3 +9,7 @@ struct book
 int id;
 char title[30];
 char author[20];
+int qty;
+int issued;
+float price;
+};
