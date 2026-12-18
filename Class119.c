@@ -152,3 +152,9 @@ for(i=0;i<nb;i++)
 printf("%d %s %s %d %d %d %.2f\n",b[i].id,b[i].title,b[i].author,b[i].qty,b[i].issued,b[i].qty-b[i].issued,b[i].price);
 }
 }
+void searchBook()
+{
+int ch,id,i,f=0;
+char key[30];
+printf("1.search by id 2.search by title\n");
+scanf("%d",&ch);
