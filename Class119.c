@@ -13,3 +13,9 @@ int qty;
 int issued;
 float price;
 };
+struct member
+{
+int mid;
+char name[20];
+int borrowed;
+};
