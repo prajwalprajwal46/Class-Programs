@@ -146,3 +146,9 @@ if(nb==0)
 printf("no books\n");
 return;
 }
+printf("id title author qty issued available price\n");
+for(i=0;i<nb;i++)
+{
+printf("%d %s %s %d %d %d %.2f\n",b[i].id,b[i].title,b[i].author,b[i].qty,b[i].issued,b[i].qty-b[i].issued,b[i].price);
+}
+}
