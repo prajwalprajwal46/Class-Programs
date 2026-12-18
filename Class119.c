@@ -5,3 +5,7 @@
 #define LIMIT 3
 struct book
 
+{
+int id;
+char title[30];
+char author[20];
