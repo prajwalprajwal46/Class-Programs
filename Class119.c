@@ -425,3 +425,54 @@ default:printf("invalid choice\n");
 }
 }while(ch!=8);
 }
+void memberMenu()
+{
+int ch;
+do
+{
+printf("\n1.add 2.display 3.delete 4.back\n");
+scanf("%d",&ch);
+switch(ch)
+{
+case 1:addMember();
+break;
+case 2:displayMembers();
+break;
+case 3:deleteMember();
+break;
+case 4:break;
+default:printf("invalid choice\n");
+}
+}while(ch!=4);
+}
+int main()
+{
+int ch;
+loadData();
+while(1)
+{
+printf("\n----- library management -----\n");
+printf("1.books 2.members 3.issue 4.return 5.report 6.log 7.exit\n");
+printf("enter your choice\n");
+scanf("%d",&ch);
+switch(ch)
+{
+case 1:bookMenu();
+break;
+case 2:memberMenu();
+break;
+case 3:issueBook();
+break;
+case 4:returnBook();
+break;
+case 5:report();
+break;
+case 6:showLog();
+break;
+case 7:saveData();
+printf("data saved, thank you");
+return 0;
+default:printf("invalid choice\n");
+}
+}
+}
