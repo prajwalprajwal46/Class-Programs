@@ -125,4 +125,9 @@ if(findBook(id)!=-1)
 printf("book id already exists\n");
 return;
 }
+b[nb].id=id;
+printf("enter title (no spaces)\n");
+scanf("%s",b[nb].title);
+printf("enter author\n");
+scanf("%s",b[nb].author);
 
