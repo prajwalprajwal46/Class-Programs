@@ -22,3 +22,13 @@ int borrowed;
 struct book b[MAXB];
 struct member m[MAXM];
 int nb=0,nm=0;
+void loadData()
+{
+FILE *fp;
+fp=fopen("books.dat","rb");
+if(fp!=NULL)
+{
+if(fread(&nb,sizeof(int),1,fp)==1)
+fread(b,sizeof(struct book),nb,fp);
+fclose(fp);
+}
