@@ -138,3 +138,11 @@ nb++;
 saveData();
 printf("book added\n");
 }
+void displayBooks()
+{
+int i;
+if(nb==0)
+{
+printf("no books\n");
+return;
+}
