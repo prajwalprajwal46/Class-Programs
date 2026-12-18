@@ -56,3 +56,13 @@ return;
 fwrite(&nb,sizeof(int),1,fp);
 fwrite(b,sizeof(struct book),nb,fp);
 fclose(fp);
+fp=fopen("members.dat","wb");
+if(fp==NULL)
+{
+printf("unable to save members\n");
+return;
+}
+fwrite(&nm,sizeof(int),1,fp);
+fwrite(m,sizeof(struct member),nm,fp);
+fclose(fp);
+}
