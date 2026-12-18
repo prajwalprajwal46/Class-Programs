@@ -254,3 +254,120 @@ b[j+1]=t;
 saveData();
 displayBooks();
 }
+void addMember()
+{
+int id;
+if(nm==MAXM)
+{
+printf("member list is full\n");
+return;
+}
+printf("enter member id\n");
+scanf("%d",&id);
+if(findMember(id)!=-1)
+{
+printf("member id already exists\n");
+return;
+}
+m[nm].mid=id;
+printf("enter name\n");
+scanf("%s",m[nm].name);
+m[nm].borrowed=0;
+nm++;
+saveData();
+printf("member added\n");
+}
+void displayMembers()
+{
+int i;
+if(nm==0)
+{
+printf("no members\n");
+return;
+}
+printf("id name borrowed\n");
+for(i=0;i<nm;i++)
+{
+printf("%d %s %d\n",m[i].mid,m[i].name,m[i].borrowed);
+}
+}
+void deleteMember()
+{
+int id,i,j;
+printf("enter member id to delete\n");
+scanf("%d",&id);
+i=findMember(id);
+if(i==-1)
+{
+printf("member not found\n");
+return;
+}
+if(m[i].borrowed>0)
+{
+printf("member has books, cannot delete\n");
+return;
+}
+for(j=i;j<nm-1;j++)
+{
+m[j]=m[j+1];
+}
+nm--;
+saveData();
+printf("member deleted\n");
+}
+void issueBook()
+{
+int mid,bid,mi,bi;
+printf("enter member id and book id\n");
+scanf("%d%d",&mid,&bid);
+mi=findMember(mid);
+bi=findBook(bid);
+if(mi==-1)
+{
+printf("member not found\n");
+return;
+}
+if(bi==-1)
+{
+printf("book not found\n");
+return;
+}
+if(m[mi].borrowed>=LIMIT)
+{
+printf("member reached the limit of %d books\n",LIMIT);
+return;
+}
+if(b[bi].qty-b[bi].issued==0)
+{
+printf("no copies available\n");
+return;
+}
+b[bi].issued++;
+m[mi].borrowed++;
+saveData();
+writeLog("issued",mid,bid);
+printf("book issued\n");
+}
+void returnBook()
+{
+int mid,bid,mi,bi;
+printf("enter member id and book id\n");
+scanf("%d%d",&mid,&bid);
+mi=findMember(mid);
+bi=findBook(bid);
+if(mi==-1||bi==-1)
+{
+printf("member or book not found\n");
+return;
+}
+if(m[mi].borrowed==0||b[bi].issued==0)
+{
+printf("nothing to return\n");
+return;
+}
+b[bi].issued--;
+m[mi].borrowed--;
+saveData();
+writeLog("returned",mid,bid);
+printf("book returned\n");
+}
