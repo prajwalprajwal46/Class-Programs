@@ -110,4 +110,12 @@ return i;
 }
 return -1;
 }
+void addBook()
+{
+int id;
+if(nb==MAXB)
+{
+printf("library is full\n");
+return;
+}
 
