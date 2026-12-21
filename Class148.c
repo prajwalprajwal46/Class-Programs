@@ -2,4 +2,6 @@
 #include <stdio.h>
 int main() 
 {
+int n, a = 0, b = 1, next, i;
+  int even_count = 0, odd_count = 0;
   
