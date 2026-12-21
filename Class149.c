@@ -30,3 +30,7 @@ printf("enter x and y of second point\n");
 scanf("%f%f",&b.x,&b.y);
 dx=b.x-a.x;
 dy=b.y-a.y;
+d=sqrt(dx*dx+dy*dy);
+printf("distance %f",d);
+return 0;
+}
