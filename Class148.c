@@ -6,4 +6,7 @@ int n, a = 0, b = 1, next, i;
 int even_count = 0, odd_count = 0;
 printf("Enter number of terms: ");
 scanf("%d", &n);
-  
+if (n <= 0) 
+{
+printf("Enter a positive number.\n");
+      
