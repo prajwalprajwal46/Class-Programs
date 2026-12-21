@@ -9,4 +9,6 @@ scanf("%d", &n);
 if (n <= 0) 
 {
 printf("Enter a positive number.\n");
+return 0;
+}
       
