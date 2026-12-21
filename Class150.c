@@ -16,3 +16,9 @@ for(i=0;i<n;i++)
 {
 for(j=0;j<n;j++)
 {
+b[j][n-1-i]=a[i][j];
+}
+}
+printf("rotated matrix\n");
+for(i=0;i<n;i++)
+{
