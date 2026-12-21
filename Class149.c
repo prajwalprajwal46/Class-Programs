@@ -28,3 +28,5 @@ printf("enter x and y of first point\n");
 scanf("%f%f",&a.x,&a.y);
 printf("enter x and y of second point\n");
 scanf("%f%f",&b.x,&b.y);
+dx=b.x-a.x;
+dy=b.y-a.y;
