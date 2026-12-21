@@ -19,4 +19,6 @@ else odd_count++;
 next = a + b;
 a = b;
 b = next;
+}
+printf("\nEven: %d, Odd: %d\n", even_count, odd_count);
           
