@@ -22,3 +22,5 @@ b = next;
 }
 printf("\nEven: %d, Odd: %d\n", even_count, odd_count);
           
+return 0;
+}
