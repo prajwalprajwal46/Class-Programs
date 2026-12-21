@@ -14,3 +14,10 @@ scanf("%d",&a[i][j]);
 }
 for(i=0;i<n;i++)
 {
+p=p+a[i][i];
+s=s+a[i][n-1-i];
+}
+printf("primary diagonal sum %d\n",p);
+printf("secondary diagonal sum %d",s);
+return 0;
+}
