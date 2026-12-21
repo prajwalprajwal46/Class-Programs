@@ -7,3 +7,6 @@ scanf("%d",&n);
 printf("enter %d numbers\n",n-1);
 for(i=0;i<n-1;i++)
 {
+scanf("%d",&a[i]);
+sum=sum+a[i];
+}
