@@ -10,3 +10,6 @@ float y;
 int main()
 {
 struct point a,b;
+float dx,dy,d;
+printf("enter x and y of first point\n");
+scanf("%f%f",&a.x,&a.y);
