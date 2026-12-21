@@ -14,4 +14,6 @@ return 0;
 for (i = 0; i < n; i++) 
 {
 printf("%d ", a);
+if (a % 2 == 0) even_count++;
+else odd_count++;
           
