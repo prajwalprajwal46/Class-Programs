@@ -10,3 +10,6 @@ for(i=0;i<n-1;i++)
 scanf("%d",&a[i]);
 sum=sum+a[i];
 }
+printf("missing number %d",n*(n+1)/2-sum);
+return 0;
+}
