@@ -7,3 +7,5 @@ int main() {
     for (int i = 0; s[i] != '\0'; i++) {
         unsigned char c = (unsigned char)s[i];
         
+if (islower(c)) s[i] = (char)toupper(c);
+        else if (isupper(c)) s[i] = (char)tolower(c);
