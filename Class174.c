@@ -1,2 +1,5 @@
 #include <stdio.h>
 #include <ctype.h>
+int main() {
+    char s[200];
+    
