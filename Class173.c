@@ -13,3 +13,10 @@ int main() {
         if (isspace((unsigned char)ch)) in_word = 0;
         else if (!in_word) { in_word = 1; words++; }
 
+    }
+    fclose(fp);
+    printf("Chars: %d, Words: %d, Lines: %d\n", chars, words, lines);
+    return 0;
+}
+
+
