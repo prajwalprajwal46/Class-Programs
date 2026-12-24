@@ -13,3 +13,7 @@ printf("Enter real and imag of 1st number: ");
 if (scanf("%lf %lf", &b.real, &b.imag) != 2) return 0;
     sum.real = a.real + b.real;
     
+sum.imag = a.imag + b.imag;
+    printf("Sum: %.2f + %.2fi\n", sum.real, sum.imag);
+    return 0;
+}
