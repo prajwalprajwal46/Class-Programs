@@ -9,3 +9,9 @@ int main() {
         
 if (islower(c)) s[i] = (char)toupper(c);
         else if (isupper(c)) s[i] = (char)tolower(c);
+    }
+    printf("%s", s);
+    return 0;
+}
+
+
