@@ -8,4 +8,8 @@ if (scanf("%d", &n) != 1 || n <= 0) return 0;
         
 if (n % i == 0) sum += i;
     }
-    
+ printf("%s\n", (sum == n) ? "Perfect number" : "Not a perfect number");
+    return 0;
+}
+
+
