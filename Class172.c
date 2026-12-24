@@ -6,3 +6,7 @@ struct Complex {
 int main() {
     struct Complex a, b, sum;
     
+printf("Enter real and imag of 1st number: ");
+    if (scanf("%lf %lf", &a.real, &a.imag) != 2) return 0;
+    printf("Enter real and imag of 2nd number: ");
+    
