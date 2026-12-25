@@ -7,4 +7,6 @@ int main() {
     if (!in) { printf("Source open failed\n"); return 1; }
     FILE *out = fopen(dst, "wb");
     if (!out) { fclose(in); printf("Destination open failed\n"); return 1; }
+    unsigned char buf[1024];
+    size_t n;
     
