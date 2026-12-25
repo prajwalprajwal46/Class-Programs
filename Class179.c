@@ -4,4 +4,7 @@ int main() {
     printf("Enter source and destination filenames: ");
    if (scanf("%59s %59s", src, dst) != 2) return 0;
     FILE *in = fopen(src, "rb");
+    if (!in) { printf("Source open failed\n"); return 1; }
+    FILE *out = fopen(dst, "wb");
+    if (!out) { fclose(in); printf("Destination open failed\n"); return 1; }
     
