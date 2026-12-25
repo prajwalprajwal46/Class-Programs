@@ -5,4 +5,7 @@ int main() {
     while (1) {
       printf("\n1.Push 2.Pop 3.Peek 4.Exit: ");
         if (scanf("%d", &ch) != 1 || ch == 4) break;
-        
+    if (ch == 1) {
+            if (top == MAX - 1) printf("Overflow\n");
+            else if (scanf("%d", &val) == 1) stack[++top] = val;
+        } 
