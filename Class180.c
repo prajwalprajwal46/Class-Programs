@@ -9,3 +9,7 @@ int main() {
             if (top == MAX - 1) printf("Overflow\n");
             else if (scanf("%d", &val) == 1) stack[++top] = val;
         } 
+else if (ch == 2) {
+            if (top == -1) printf("Underflow\n");
+            else printf("Popped: %d\n", stack[top--]);
+        } 
