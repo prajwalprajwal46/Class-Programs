@@ -13,3 +13,12 @@ else if (ch == 2) {
             if (top == -1) printf("Underflow\n");
             else printf("Popped: %d\n", stack[top--]);
         } 
+else if (ch == 3) {
+            if (top == -1) printf("Empty\n");
+            else printf("Top: %d\n", stack[top]);
+        }
+    }
+    return 0;
+}
+
+
