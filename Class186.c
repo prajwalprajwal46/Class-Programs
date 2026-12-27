@@ -14,4 +14,8 @@ rev = rev * 10 + rem;
 n = n / 10;
 }
 
-if (temp == rev) {
+if (temp == rev)
+{
+printf("Number is palindrome.\n");
+} else 
+{
