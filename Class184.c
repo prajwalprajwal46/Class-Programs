@@ -17,4 +17,7 @@ struct Record r;
 scanf("%d %29s %f", &r.id, r.name, &r.cgpa);
 fwrite(&r, sizeof(r), 1, fp);
 }
-    
+fclose(fp);
+fp = fopen("students.dat", "rb");
+if (!fp) return 1;
+struct Record r;
