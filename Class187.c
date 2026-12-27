@@ -13,3 +13,20 @@ int main() {
         bill = (200 * 0.80) + ((storage - 200) * 0.90);
     } 
     
+else {
+        bill = (200 * 0.80) + (100 * 0.90) + ((storage - 300) * 1.00);
+    }
+
+  
+    bill = bill + 100;
+
+  
+    if (bill > 400) {
+        bill = bill + (bill * 0.15);
+    }
+
+    printf("The total amount payable is %.2f\n", bill);
+
+    return 0;
+}
+
