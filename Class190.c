@@ -23,4 +23,8 @@ else if (days <= 20) {
         fine = (5 * 1.00) + (5 * 2.00) + (10 * 5.00) + ((days - 20) * 10.00);
     }
 
-    
+ printf("Total fine payable: Rs. %.2f\n", fine);
+
+    return 0;
+}
+
