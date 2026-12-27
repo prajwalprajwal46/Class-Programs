@@ -17,5 +17,11 @@ n = n / 10;
 if (temp == rev)
 {
 printf("Number is palindrome.\n");
-} else 
+} 
+else 
 {
+printf("Number is not palindrome.\n");
+}
+
+return 0;
+}   
