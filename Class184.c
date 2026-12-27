@@ -11,5 +11,10 @@ printf("Enter number of records: ");
 if (scanf("%d", &n) != 1 || n <= 0) return 0;
 FILE *fp = fopen("students.dat", "wb");
 if (!fp) return 1;
-for (int i = 0; i < n; i++) {
-        
+for (int i = 0; i < n; i++) 
+{
+struct Record r;
+scanf("%d %29s %f", &r.id, r.name, &r.cgpa);
+fwrite(&r, sizeof(r), 1, fp);
+}
+    
