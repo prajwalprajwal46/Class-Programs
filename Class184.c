@@ -21,3 +21,8 @@ fclose(fp);
 fp = fopen("students.dat", "rb");
 if (!fp) return 1;
 struct Record r;
+printf("Stored records:\n");
+while (fread(&r, sizeof(r), 1, fp) == 1) printf("%d %s %.2f\n", r.id, r.name, r.cgpa);
+fclose(fp);
+return 0;
+}
