@@ -27,3 +27,9 @@ int main() {
     printf("Enter count (1..100): ");
     if (scanf("%d", &n) != 1 || n < 1 || n > 100) return 0;
     
+for (int i = 0; i < n; i++) scanf("%d", &a[i]);
+    quick_sort(a, 0, n - 1);
+    for (int i = 0; i < n; i++) printf("%d ", a[i]);
+    printf("\n");
+    return 0;
+}
