@@ -9,4 +9,7 @@ int main()
 int n;
 printf("Enter number of records: ");
 if (scanf("%d", &n) != 1 || n <= 0) return 0;
-    
+FILE *fp = fopen("students.dat", "wb");
+if (!fp) return 1;
+for (int i = 0; i < n; i++) {
+        
