@@ -4,4 +4,6 @@ void swap(int *x, int *y) {
 }
 int partition(int a[], int low, int high) {
     int pivot = a[high], i = low - 1;
-    
+    for (int j = low; j < high; j++) {
+        if (a[j] < pivot) {
+            
