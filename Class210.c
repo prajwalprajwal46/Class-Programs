@@ -8,3 +8,6 @@ return 0;
 void main()
 {
 int year;
+printf("Enter a year: ");
+scanf("%d", &year);
+if (leap(year) == 1)
