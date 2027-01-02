@@ -15,3 +15,4 @@ void main()
 {
 int i, num;
 printf("Enter the limit: ");
+scanf("%d", &num);
