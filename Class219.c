@@ -7,3 +7,5 @@ for (i = 1; i < n; i++)
 if (a[i] > big)
 big = a[i];
 }
+return big;
+}
