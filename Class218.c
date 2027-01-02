@@ -14,3 +14,4 @@ return 1;
 void main()
 {
 int i, num;
+printf("Enter the limit: ");
