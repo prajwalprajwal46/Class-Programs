@@ -9,3 +9,6 @@ void main()
 {
 int num;
 printf("Enter a number: ");
+scanf("%d", &num);
+table(num);
+}
