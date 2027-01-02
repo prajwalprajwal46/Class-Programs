@@ -13,3 +13,5 @@ void main()
 {
 int a[100], i, n;
 printf("Enter size (1 to 100): ");
+scanf("%d", &n);
+printf("Enter elements: ");
