@@ -14,3 +14,5 @@ return count;
 void main()
 {
 char word[100];
+printf("Enter a word: ");
+scanf("%99s", word);
