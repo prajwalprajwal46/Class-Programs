@@ -11,3 +11,6 @@ count++;
 }
 return count;
 }
+void main()
+{
+char word[100];
