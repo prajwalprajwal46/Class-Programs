@@ -9,3 +9,7 @@ big = a[i];
 }
 return big;
 }
+void main()
+{
+int a[100], i, n;
+printf("Enter size (1 to 100): ");
