@@ -16,3 +16,5 @@ void main()
 char word[100];
 printf("Enter a word: ");
 scanf("%99s", word);
+printf("Number of vowels is %d", vowels(word));
+}
