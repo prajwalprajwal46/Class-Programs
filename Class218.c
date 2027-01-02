@@ -11,3 +11,6 @@ return 0;
 }
 return 1;
 }
+void main()
+{
+int i, num;
