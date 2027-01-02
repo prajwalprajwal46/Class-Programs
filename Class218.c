@@ -17,3 +17,6 @@ int i, num;
 printf("Enter the limit: ");
 scanf("%d", &num);
 for (i = 2; i <= num; i++)
+if (prime(i))
+printf("%d ", i);
+}
