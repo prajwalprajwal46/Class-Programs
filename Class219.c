@@ -1,3 +1,6 @@
 #include <stdio.h>
 int largest(int a[], int n)
 {
+int i, big = a[0];
+for (i = 1; i < n; i++)
+{
